@@ -1,4 +1,4 @@
-package ma.enset.transfer.commands;
+package net.fz.transfer.commands;
 
 import org.axonframework.commandhandling.CommandExecutionException;
 import org.springframework.http.HttpStatus;

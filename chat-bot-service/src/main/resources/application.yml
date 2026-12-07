@@ -1,0 +1,31 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: chat-bot-service
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+  mvc:
+    problemdetails:
+      enabled: true
+  ai:
+    # Modèle de langage : Ollama en local. Pour OpenAI / Anthropic / autre, remplacer le starter
+    # spring-ai-starter-model-ollama dans le pom (voir README) et ces propriétés.
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      init:
+        pull-model-strategy: when_missing
+      chat:
+        options:
+          model: ${OLLAMA_MODEL:llama3.2}
+          temperature: 0.2
+    # Client MCP : se connecte aux serveurs MCP des deux services métier (transport Streamable HTTP, endpoint /mcp)
+    mcp:
+      client:
+        request-timeout: 60s
+        streamable-http:
+          connections:
+            beneficiaries:
+              url: ${BENEFICIARY_MCP_URL:http://localhost:8081}
+            transfers:
+              url: ${TRANSFER_MCP_URL:http://localhost:8082}

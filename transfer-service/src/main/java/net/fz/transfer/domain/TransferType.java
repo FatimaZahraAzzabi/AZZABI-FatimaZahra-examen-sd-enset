@@ -1,3 +1,3 @@
-package ma.enset.transfer.domain;
+package net.fz.transfer.domain;
 
 public enum TransferType { NORMAL, INSTANT }

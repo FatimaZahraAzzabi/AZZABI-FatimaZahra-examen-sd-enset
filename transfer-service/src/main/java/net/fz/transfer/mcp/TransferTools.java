@@ -1,10 +1,10 @@
-package ma.enset.transfer.mcp;
+package net.fz.transfer.mcp;
 
 import java.util.List;
-import ma.enset.transfer.domain.TransferStatus;
-import ma.enset.transfer.query.TransferEntity;
-import ma.enset.transfer.query.TransferRepository;
-import ma.enset.transfer.query.TransferView;
+import net.fz.transfer.domain.TransferStatus;
+import net.fz.transfer.query.TransferEntity;
+import net.fz.transfer.query.TransferRepository;
+import net.fz.transfer.query.TransferView;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
 import org.springframework.stereotype.Component;

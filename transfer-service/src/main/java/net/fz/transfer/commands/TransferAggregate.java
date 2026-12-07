@@ -5,12 +5,15 @@ import static org.axonframework.modelling.command.AggregateLifecycle.apply;
 import java.math.BigDecimal;
 import java.util.Map;
 import java.util.Set;
-import ma.enset.transfer.domain.TransferStatus;
-import ma.enset.transfer.domain.TransferType;
-import ma.enset.transfer.events.TransferCanceledEvent;
-import ma.enset.transfer.events.TransferCreatedEvent;
-import ma.enset.transfer.events.TransferExecutedEvent;
-import ma.enset.transfer.events.TransferRejectedEvent;
+
+import net.fz.transfer.commands.CancelTransferCommand;
+import net.fz.transfer.commands.CreateTransferCommand;
+import net.fz.transfer.domain.TransferStatus;
+import net.fz.transfer.domain.TransferType;
+import net.fz.transfer.events.TransferCanceledEvent;
+import net.fz.transfer.events.TransferCreatedEvent;
+import net.fz.transfer.events.TransferExecutedEvent;
+import net.fz.transfer.events.TransferRejectedEvent;
 import org.axonframework.commandhandling.CommandHandler;
 import org.axonframework.eventsourcing.EventSourcingHandler;
 import org.axonframework.modelling.command.AggregateIdentifier;
@@ -61,13 +64,13 @@ public class TransferAggregate {
     }
 
     @CommandHandler
-    public void handle(ExecuteTransferCommand c) {
+    public void handle(net.fz.transfer.commands.ExecuteTransferCommand c) {
         checkTransition(TransferStatus.EXECUTED);
         apply(new TransferExecutedEvent(id));
     }
 
     @CommandHandler
-    public void handle(RejectTransferCommand c) {
+    public void handle(net.fz.transfer.commands.RejectTransferCommand c) {
         checkTransition(TransferStatus.REJECTED);
         apply(new TransferRejectedEvent(id, c.reason()));
     }

@@ -1,4 +1,4 @@
-package ma.enset.transfer.mcp;
+package net.fz.transfer.mcp;
 
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;

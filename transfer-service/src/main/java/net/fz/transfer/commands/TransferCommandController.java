@@ -1,4 +1,4 @@
-package ma.enset.transfer.commands;
+package net.fz.transfer.commands;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
@@ -8,9 +8,9 @@ import java.util.Date;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;
-import ma.enset.common.BeneficiaryView;
-import ma.enset.common.FindBeneficiaryByIdQuery;
-import ma.enset.transfer.domain.TransferType;
+import net.fz.commonapi.BeneficiaryView;
+import net.fz.commonapi.FindBeneficiaryByIdQuery;
+import net.fz.transfer.domain.TransferType;
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.axonframework.messaging.responsetypes.ResponseTypes;
 import org.axonframework.queryhandling.QueryGateway;
