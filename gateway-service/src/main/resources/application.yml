@@ -1,0 +1,35 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: gateway-service
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+  cloud:
+    gateway:
+      server:
+        webflux:
+          globalcors:
+            cors-configurations:
+              '[/**]':
+                allowedOrigins: ${FRONTEND_ORIGIN:http://localhost:4200}
+                allowedMethods: "*"
+                allowedHeaders: "*"
+          routes:
+            - id: beneficiaries
+              uri: lb://beneficiary-service
+              predicates:
+                - Path=/api/beneficiaries/**
+            - id: transfers
+              uri: lb://transfer-service
+              predicates:
+                - Path=/api/transfers/**
+            - id: chat
+              uri: lb://chat-bot-service
+              predicates:
+                - Path=/api/chat/**
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
