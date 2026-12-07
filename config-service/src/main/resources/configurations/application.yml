@@ -1,0 +1,19 @@
+# Configuration commune à tous les clients du Config Service.
+# Les ${...} sont résolus côté client (variables d'environnement).
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka}
+  instance:
+    prefer-ip-address: true
+axon:
+  axonserver:
+    servers: ${AXON_SERVER:localhost:8124}
+  serializer:
+    general: jackson
+    events: jackson
+    messages: jackson
+spring:
+  mvc:
+    problemdetails:
+      enabled: true

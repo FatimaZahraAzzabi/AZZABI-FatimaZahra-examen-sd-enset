@@ -1,0 +1,14 @@
+server:
+  port: 8888
+spring:
+  application:
+    name: config-service
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          # Pour utiliser un dépôt Git à la place : retirer "native" et définir
+          # spring.cloud.config.server.git.uri=https://github.com/<user>/<depot-config>
+          search-locations: classpath:/configurations

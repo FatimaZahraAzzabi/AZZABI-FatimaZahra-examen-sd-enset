@@ -1,0 +1,3 @@
+# Propriétés propres à transfer-service (fichier <spring.application.name>.yml).
+transfer:
+  min-amount: 100
