@@ -1,23 +1,18 @@
-package ma.enset.beneficiary.commands;
+package net.fz.beneficiaryservice.commands;
 
 import static org.axonframework.modelling.command.AggregateLifecycle.apply;
 import static org.axonframework.modelling.command.AggregateLifecycle.markDeleted;
 
 import java.math.BigInteger;
-import ma.enset.beneficiary.events.BeneficiaryCreatedEvent;
-import ma.enset.beneficiary.events.BeneficiaryDeletedEvent;
-import ma.enset.beneficiary.events.BeneficiaryUpdatedEvent;
-import ma.enset.common.PersonType;
+import net.fz.beneficiaryservice.events.BeneficiaryCreatedEvent;
+import net.fz.beneficiaryservice.events.BeneficiaryDeletedEvent;
+import net.fz.beneficiaryservice.events.BeneficiaryUpdatedEvent;
+import net.fz.commonapi.PersonType;
 import org.axonframework.commandhandling.CommandHandler;
 import org.axonframework.eventsourcing.EventSourcingHandler;
 import org.axonframework.modelling.command.AggregateIdentifier;
 import org.axonframework.spring.stereotype.Aggregate;
 
-/**
- * Event Sourcing : l'état est reconstruit en rejouant les événements.
- * Les @CommandHandler vérifient les règles métier puis publient un événement ;
- * seuls les @EventSourcingHandler modifient l'état.
- */
 @Aggregate
 public class BeneficiaryAggregate {
 

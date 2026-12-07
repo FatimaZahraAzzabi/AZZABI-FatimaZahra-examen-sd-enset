@@ -1,3 +1,3 @@
-package ma.enset.beneficiary.query;
+package net.fz.beneficiaryservice.query;
 
 public record GetAllBeneficiariesQuery(int limit) {}

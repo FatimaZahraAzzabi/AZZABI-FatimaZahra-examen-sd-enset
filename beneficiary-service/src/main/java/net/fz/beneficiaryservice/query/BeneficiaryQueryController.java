@@ -1,9 +1,9 @@
-package ma.enset.beneficiary.query;
+package net.fz.beneficiaryservice.query;
 
 import java.util.List;
 import java.util.concurrent.CompletionException;
-import ma.enset.common.BeneficiaryView;
-import ma.enset.common.FindBeneficiaryByIdQuery;
+import net.fz.commonapi.BeneficiaryView;
+import net.fz.commonapi.FindBeneficiaryByIdQuery;
 import org.axonframework.eventsourcing.eventstore.EventStore;
 import org.axonframework.messaging.responsetypes.ResponseTypes;
 import org.axonframework.queryhandling.QueryGateway;

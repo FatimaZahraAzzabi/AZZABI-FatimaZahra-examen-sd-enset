@@ -1,14 +1,13 @@
-package ma.enset.beneficiary.query;
+package net.fz.beneficiaryservice.query;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
-import ma.enset.common.BeneficiaryView;
-import ma.enset.common.PersonType;
+import net.fz.commonapi.BeneficiaryView;
+import net.fz.commonapi.PersonType;
 
-/** Modèle de lecture (H2), alimenté uniquement par les événements. */
 @Entity
 @Table(name = "beneficiaries")
 public class BeneficiaryEntity {

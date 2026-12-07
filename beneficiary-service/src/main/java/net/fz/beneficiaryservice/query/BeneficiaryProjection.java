@@ -1,11 +1,11 @@
-package ma.enset.beneficiary.query;
+package net.fz.beneficiaryservice.query;
 
 import java.util.NoSuchElementException;
-import ma.enset.beneficiary.events.BeneficiaryCreatedEvent;
-import ma.enset.beneficiary.events.BeneficiaryDeletedEvent;
-import ma.enset.beneficiary.events.BeneficiaryUpdatedEvent;
-import ma.enset.common.BeneficiaryView;
-import ma.enset.common.FindBeneficiaryByIdQuery;
+import net.fz.beneficiaryservice.events.BeneficiaryCreatedEvent;
+import net.fz.beneficiaryservice.events.BeneficiaryDeletedEvent;
+import net.fz.beneficiaryservice.events.BeneficiaryUpdatedEvent;
+import net.fz.commonapi.BeneficiaryView;
+import net.fz.commonapi.FindBeneficiaryByIdQuery;
 import org.axonframework.config.ProcessingGroup;
 import org.axonframework.eventhandling.EventHandler;
 import org.axonframework.queryhandling.QueryHandler;

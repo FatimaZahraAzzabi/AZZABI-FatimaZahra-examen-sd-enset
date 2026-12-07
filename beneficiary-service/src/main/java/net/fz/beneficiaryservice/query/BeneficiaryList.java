@@ -1,7 +1,6 @@
-package ma.enset.beneficiary.query;
+package net.fz.beneficiaryservice.query;
 
 import java.util.List;
-import ma.enset.common.BeneficiaryView;
+import net.fz.commonapi.BeneficiaryView;
 
-/** Enveloppe de réponse : évite les problèmes de désérialisation des listes nues. */
 public record BeneficiaryList(List<BeneficiaryView> items) {}

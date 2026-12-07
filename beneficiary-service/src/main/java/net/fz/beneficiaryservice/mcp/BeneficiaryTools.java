@@ -1,9 +1,9 @@
-package ma.enset.beneficiary.mcp;
+package net.fz.beneficiaryservice.mcp;
 
 import java.util.List;
-import ma.enset.beneficiary.query.BeneficiaryEntity;
-import ma.enset.beneficiary.query.BeneficiaryRepository;
-import ma.enset.common.BeneficiaryView;
+import net.fz.beneficiaryservice.query.BeneficiaryEntity;
+import net.fz.beneficiaryservice.query.BeneficiaryRepository;
+import net.fz.commonapi.BeneficiaryView;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
 import org.springframework.stereotype.Component;

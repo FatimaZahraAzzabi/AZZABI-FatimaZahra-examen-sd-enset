@@ -8,7 +8,7 @@
         <relativePath/>
     </parent>
     <groupId>net.fz</groupId>
-    <artifactId>examen-sd-enset</artifactId>
+    <artifactId>demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
     <name>Examen systemes distribues agentiques - ENSET</name>
@@ -23,9 +23,7 @@
         <module>discovery-service</module>
         <module>config-service</module>
         <module>gateway-service</module>
-        <module>beneficiary-service</module>
-        <module>transfer-service</module>
-        <module>chat-bot-service</module>
+
     </modules>
     <dependencyManagement>
         <dependencies>

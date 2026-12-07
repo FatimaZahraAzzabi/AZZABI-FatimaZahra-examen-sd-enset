@@ -1,4 +1,4 @@
-package ma.enset.beneficiary.mcp;
+package net.fz.beneficiaryservice.mcp;
 
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;

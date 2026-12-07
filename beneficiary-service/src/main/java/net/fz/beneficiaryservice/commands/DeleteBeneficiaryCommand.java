@@ -1,4 +1,4 @@
-package ma.enset.beneficiary.commands;
+package net.fz.beneficiaryservice.commands;
 
 import org.axonframework.modelling.command.TargetAggregateIdentifier;
 

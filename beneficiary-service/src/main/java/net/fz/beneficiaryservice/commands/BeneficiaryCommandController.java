@@ -1,8 +1,8 @@
-package ma.enset.beneficiary.commands;
+package net.fz.beneficiaryservice.commands;
 
 import java.util.Map;
 import java.util.UUID;
-import ma.enset.common.PersonType;
+import net.fz.commonapi.PersonType;
 import org.axonframework.commandhandling.gateway.CommandGateway;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
